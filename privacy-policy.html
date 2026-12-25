@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="MakroTakvim Android uygulaması için Google Play uyumlu Gizlilik Politikası (Türkçe / English).">
+  <title>MakroTakvim — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-alt: #eef3f9;
+      --border: #d8e2ee;
+      --text: #0f1f33;
+      --text-muted: #4b617a;
+      --primary: #0b4f7a;
+      --primary-soft: #e3eff8;
+      --accent: #0f766e;
+      --accent-soft: #e6f5f3;
+      --shadow: 0 8px 28px rgba(15, 31, 51, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #08121d;
+        --surface: #0f1f30;
+        --surface-alt: #14283d;
+        --border: #213a54;
+        --text: #e9f0f8;
+        --text-muted: #9eb3c9;
+        --primary: #63b3ed;
+        --primary-soft: rgba(99, 179, 237, 0.14);
+        --accent: #5eead4;
+        --accent-soft: rgba(94, 234, 212, 0.12);
+        --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .brand-badge {
+        color: #08121d;
+      }
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 8px 14px;
+      min-height: 40px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--surface);
+      color: var(--primary);
+      box-shadow: 0 2px 6px rgba(15, 31, 51, 0.08);
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .pill.accent {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .policy-lang[hidden] {
+      display: none;
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 10px rgba(15, 31, 51, 0.03);
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 10px;
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      background: var(--surface-alt);
+      color: var(--text);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--text);
+      font-weight: 700;
+      background: var(--surface-alt);
+      white-space: nowrap;
+    }
+
+    td {
+      color: var(--text-muted);
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true">MT</div>
+          <div>
+            <h1>MakroTakvim</h1>
+            <p class="brand-sub">com.aistudio.makrotakvim.qzrkhv</p>
+          </div>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language / Dil">
+          <button type="button" class="lang-btn" id="btn-tr" aria-pressed="true" onclick="setLang('tr')">Türkçe</button>
+          <button type="button" class="lang-btn" id="btn-en" aria-pressed="false" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+      <div class="meta-row">
+        <span class="pill" id="meta-doc">Gizlilik Politikası</span>
+        <span class="pill accent" id="meta-date">Son güncelleme: 25 Aralık 2026</span>
+      </div>
+    </header>
+
+    <!-- TÜRKÇE -->
+    <article id="policy-tr" class="policy-lang" lang="tr">
+      <section class="card">
+        <h2>1. Giriş ve Kapsam</h2>
+        <p>
+          Bu Gizlilik Politikası, <strong>MakroTakvim</strong> Android uygulaması
+          (<code>com.aistudio.makrotakvim.qzrkhv</code>) için hazırlanmıştır. Uygulama,
+          <strong>pirsus lab.</strong> tarafından sunulmaktadır.
+          Politikanın amacı, uygulamanın verileri nasıl işlediğini, hangi cihaz izinlerini
+          neden kullandığını ve hangi üçüncü taraf servislerle iletişim kurduğunu şeffaf
+          biçimde açıklamaktır.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. İsteğe Bağlı Hesap ve Toplanmayan Veriler</h2>
+        <p>
+          Ekonomik takvim ve merkez bankası verileri hesap oluşturmadan ücretsiz kullanılabilir.
+          Yalnızca Pro abonelik ve isteğe bağlı yapay zekâ (AI) analizleri için <strong>Hesap</strong>
+          sekmesinden Google ile Giriş Yap seçeneğini kullandığınızda Google kimlik bilgileriniz
+          (ad, e-posta adresi, profil görseli URL’si ve Firebase kullanıcı kimliği) aboneliğinizi
+          uygulama güncelleme ve yeniden yükleme sonrasında korumak amacıyla işlenir. Uygulama
+          aşağıdaki veri türlerini doğrudan <strong>toplamaz, saklamaz veya satmaz</strong>:
+        </p>
+        <ul>
+          <li>Konum (GPS), kamera, mikrofon, rehber, fotoğraf veya dosya depolama erişimi.</li>
+          <li>Reklam kimliği (Advertising ID), üçüncü taraf reklam SDK’ları veya kullanıcı profilleme verileri.</li>
+          <li>Uygulama içi davranış analizi (analytics) veya uygulamalar arası izleme verileri.</li>
+          <li>Ödeme kartı veya banka bilgileri (abonelik ödemeleri yalnızca Google Play tarafından işlenir).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Cihaz İçinde Saklanan Veriler</h2>
+        <p>
+          Uygulamanın çalışması için gereken tercihler ve içerikler yalnızca kendi cihazınızda
+          (Room yerel veritabanı ve DataStore) saklanır:
+        </p>
+        <ul>
+          <li>Tema tercihi (açık / koyu / sistem) ve filtre seçimleri.</li>
+          <li>Bildirim ve alarm ayarları (ülke, etki seviyesi ve bildirim zamanlaması).</li>
+          <li>Önbelleğe alınan ekonomik takvim olayları, merkez bankası faiz oranları ve oluşturduğunuz özel takvim kayıtları.</li>
+          <li>İsteğe bağlı olarak ürettiğiniz yapay zekâ (AI) senaryo ve faiz analizi önbelleği.</li>
+        </ul>
+        <p>
+          Android’in standart otomatik yedekleme (<code>allowBackup</code>) özelliği, cihaz
+          ayarlarınıza bağlı olarak bu yerel uygulama verilerini Google hesabınızdaki Android
+          yedeğine dahil edebilir.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Kullanılan Android İzinleri</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>İzin</th>
+                <th>Kullanım Amacı</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>INTERNET</code></td>
+                <td>Canlı ekonomik takvim verilerini, merkez bankası faiz oranlarını, piyasa grafiklerini ve kullanıcı talepli AI analizlerini almak için.</td>
+              </tr>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>İsteğe bağlı ekonomik veri bildirimlerini göstermek için çalışma zamanında istenir.</td>
+              </tr>
+              <tr>
+                <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+                <td>Cihaz yeniden başlatıldığında veya uygulama güncellendiğinde etkin alarmları yeniden planlamak için.</td>
+              </tr>
+              <tr>
+                <td><code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code></td>
+                <td>Etkinleştirilen ekonomik veri bildirimlerinin tam açıklama saatinde tetiklenmesini sağlamak için (<code>SCHEDULE_EXACT_ALARM</code> yalnızca Android 12 ve alt sürümlerde kullanılır).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>5. Üçüncü Taraf Servis Sağlayıcılar ve Veri Paylaşımı</h2>
+        <p>
+          Uygulama kullanıcı verilerini reklam amaçlı veya ticari olarak hiçbir tarafla
+          <strong>paylaşmaz ve satmaz</strong>. Ancak güncel verilerin getirilmesi ve
+          isteğe bağlı özelliklerin çalıştırılması için cihazınız doğrudan aşağıdaki
+          üçüncü taraf servislerle iletişim kurar:
+        </p>
+        <ul>
+          <li>
+            <strong>Ekonomik Takvim ve Piyasa Veri Sağlayıcıları</strong> (TradingView ekonomik takvim ve gömülü grafik görünümü, yedek olarak FairEconomy / ForexFactory, Bank for International Settlements [BIS], Yahoo Finance ve yapılandırılmışsa isteğe bağlı Financial Modeling Prep [FMP]): Standart ağ isteği üstverileri (IP adresi, kullanıcı aracısı, istek zamanı) ilgili sağlayıcıların kendi gizlilik politikaları kapsamında işlenebilir.
+          </li>
+          <li>
+            <strong>Kimlik Doğrulama, Bulut Eşitleme ve Faturalandırma</strong> (Google Firebase Authentication, Cloud Firestore ve Google Play Billing): Google ile giriş yaptığınızda profil bilgileriniz ve Google Play abonelik durumunuz (ham satın alma belirteci yerine SHA-256 özeti ile) yalnızca sizin erişebildiğiniz kullanıcı hesabınızda eşitlenir.
+          </li>
+          <li>
+            <strong>Yapay Zekâ ve Uygulama Bütünlüğü Servisleri</strong> (Google Firebase AI Logic / Gemini API ve Firebase App Check / Google reCAPTCHA): Yalnızca ilgili detay ekranındaki analiz düğmesine bastığınızda ekonomik olay/merkez bankası verisi metinleri ve İngilizce olay başlıklarının otomatik Türkçe çevirisi için olay başlıkları ile uygulama doğrulama sinyalleri Google/Firebase altyapısına iletilir.
+          </li>
+          <li>
+            <strong>Haber Akışı Kaynakları</strong> (Google News, CNBC, BBC, MarketWatch): İlgili RSS istemci kodu uygulamada gelecekteki kullanım için bulunsa da haber modülü şu anda devre dışıdır ve aktif olarak veri çekmez.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Veri Saklama, Silme ve Kullanıcı Kontrolü</h2>
+        <p>
+          Uygulama içindeki <strong>Hesap &gt; Hesabı ve Verileri Sil</strong> adımıyla veya
+          <a href="./delete-account.html" style="color: var(--primary); font-weight: 600;">Hesap ve Veri Silme sayfamızdan</a>
+          MakroTakvim hesabınız (Firebase Authentication), bulut profil ve abonelik eşitleme
+          kaydınız, özel takvim etkinlikleriniz, AI analiz önbelleğiniz ve alarm ayarlarınız
+          kalıcı olarak silinir. Yerel verileri ayrıca Android
+          <strong>Ayarlar &gt; Uygulamalar &gt; MakroTakvim &gt; Depolama &gt; Verileri Temizle</strong>
+          adımıyla da temizleyebilirsiniz. Aktif Google Play abonelikleri Google Play Store üzerinden yönetilir ve iptal edilir.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Çocukların Gizliliği</h2>
+        <p>
+          MakroTakvim genel izleyici kitlesine yöneliktir ve 13 yaşın altındaki çocuklara
+          hitap etmez. Uygulama çocuklardan bilerek kişisel veri toplamaz.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Bilgilendirme ve Yatırım Uyarısı</h2>
+        <p>
+          Uygulamada gösterilen ekonomik takvim verileri, grafikler ve isteğe bağlı üretilen
+          yapay zekâ senaryoları yalnızca genel bilgilendirme amaçlıdır; kesinlikle yatırım,
+          finans veya alım-satım tavsiyesi niteliği taşımaz.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>9. Politika Değişiklikleri ve İletişim</h2>
+        <p>
+          Bu Gizlilik Politikası zaman zaman güncellenebilir. Güncellemeler bu sayfada
+          yayınlanır ve üst kısımdaki “Son güncelleme” tarihi yenilenir.
+        </p>
+        <p>
+          <strong>Geliştirici:</strong> pirsus lab.<br>
+          <strong>E-posta:</strong> <a href="mailto:makrotakvim@gmail.com" style="color: var(--primary);">makrotakvim@gmail.com</a>
+        </p>
+      </section>
+    </article>
+
+    <!-- ENGLISH -->
+    <article id="policy-en" class="policy-lang" lang="en" hidden>
+      <section class="card">
+        <h2>1. Introduction and Scope</h2>
+        <p>
+          This Privacy Policy applies to the <strong>MakroTakvim</strong> Android application
+          (<code>com.aistudio.makrotakvim.qzrkhv</code>), provided by
+          <strong>pirsus lab.</strong> It explains how the
+          app handles information, why it uses specific Android permissions, and which
+          third-party services it connects to.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Optional Account and Data We Do Not Collect</h2>
+        <p>
+          Economic calendar and central bank data are free to use without signing in. Only when
+          you voluntarily sign in with Google in the <strong>Account</strong> tab for Pro
+          subscriptions and AI analyses do we process your Google identity information (name,
+          email address, avatar URL, and Firebase UID) to keep your subscription linked across
+          app updates and reinstalls. The app does <strong>not directly collect, store, or sell</strong>:
+        </p>
+        <ul>
+          <li>Location (GPS), camera, microphone, contacts, photos, or broad file storage access.</li>
+          <li>Advertising IDs, third-party ad SDK data, or user profiling identifiers.</li>
+          <li>In-app behavioral analytics or cross-app tracking data.</li>
+          <li>Payment card or bank details (subscriptions are processed exclusively by Google Play).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Data Stored Locally on Your Device</h2>
+        <p>
+          App preferences and cached content are stored locally on your device using Android’s
+          Room database and DataStore:
+        </p>
+        <ul>
+          <li>Theme preference (light / dark / system) and filter settings.</li>
+          <li>Notification and alarm preferences (countries, impact levels, and alert timings).</li>
+          <li>Cached economic calendar events, central bank policy rates, and custom events you create.</li>
+          <li>Cached outputs of AI scenario and rate analyses generated at your request.</li>
+        </ul>
+        <p>
+          Depending on your device settings, standard Android Auto Backup
+          (<code>allowBackup</code>) may include local app data in your Google account backup.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Android Permissions Used</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>INTERNET</code></td>
+                <td>Fetch live economic calendar events, central bank rates, market charts, and user-requested AI analyses.</td>
+              </tr>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>Requested at runtime to display optional economic event alerts.</td>
+              </tr>
+              <tr>
+                <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+                <td>Reschedule enabled local alert alarms after a device restart or app update.</td>
+              </tr>
+              <tr>
+                <td><code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code></td>
+                <td>Deliver user-enabled economic release alerts at the exact scheduled minute (<code>SCHEDULE_EXACT_ALARM</code> applies only to Android 12 / API 32 and below).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>5. Third-Party Service Providers and Data Sharing</h2>
+        <p>
+          We do <strong>not sell or share</strong> user data for advertising or commercial
+          brokerage. To fetch live market data and provide optional features, your device
+          communicates directly with the following service providers:
+        </p>
+        <ul>
+          <li>
+            <strong>Economic Calendar and Market Data Providers</strong> (TradingView economic calendar API and embedded chart widget, FairEconomy / ForexFactory fallback feed, Bank for International Settlements [BIS], Yahoo Finance chart API, and optionally Financial Modeling Prep [FMP] if configured): Standard network request metadata (such as IP address, user-agent, and request timestamp) may be processed under each provider’s own privacy policy.
+          </li>
+          <li>
+            <strong>Authentication, Cloud Sync, and Billing</strong> (Google Firebase Authentication, Cloud Firestore, and Google Play Billing): When you sign in with Google, your profile details and Google Play subscription status (using a SHA-256 hash of the purchase token instead of the raw token) are synced strictly to your owner-only account record.
+          </li>
+          <li>
+            <strong>AI and App Integrity Services</strong> (Google Firebase AI Logic / Gemini API and Firebase App Check / Google reCAPTCHA): Only when you manually tap the AI analysis button are economic event or central bank prompts sent, along with event titles for automatic Turkish translation and app integrity attestation signals, to Google/Firebase infrastructure.
+          </li>
+          <li>
+            <strong>News RSS Sources</strong> (Google News, CNBC, BBC, MarketWatch): Although RSS client code exists for optional future use, the news feature is currently disabled and does not fetch data.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Data Retention, Deletion, and User Controls</h2>
+        <p>
+          Using <strong>Account &gt; Delete Account &amp; Data</strong> inside the app or our
+          <a href="./delete-account.html" style="color: var(--primary); font-weight: 600;">Account Deletion page</a>
+          permanently deletes your MakroTakvim account (Firebase Authentication), cloud profile
+          and subscription sync record, local custom events, AI analysis cache, and alert
+          preferences. You can also clear local data under Android
+          <strong>Settings &gt; Apps &gt; MakroTakvim &gt; Storage &gt; Clear data</strong>.
+          Active Google Play subscriptions are managed and cancelled in Google Play Store.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Children’s Privacy</h2>
+        <p>
+          MakroTakvim is intended for a general audience and is not directed at children under
+          13. We do not knowingly collect personal information from children.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Informational Disclaimer</h2>
+        <p>
+          Economic calendar data, charts, and AI-generated scenarios provided in the app are
+          for informational purposes only and do not constitute financial or investment advice.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>9. Changes and Contact</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any updates will be published
+          on this page with an updated “Last updated” date.
+        </p>
+        <p>
+          <strong>Developer:</strong> pirsus lab.<br>
+          <strong>Email:</strong> <a href="mailto:makrotakvim@gmail.com" style="color: var(--primary);">makrotakvim@gmail.com</a>
+        </p>
+      </section>
+    </article>
+
+    <footer>
+      <p id="footer-note">MakroTakvim · com.aistudio.makrotakvim.qzrkhv</p>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var isTr = lang === 'tr';
+      document.documentElement.lang = isTr ? 'tr' : 'en';
+      document.getElementById('policy-tr').hidden = !isTr;
+      document.getElementById('policy-en').hidden = isTr;
+      document.getElementById('btn-tr').setAttribute('aria-pressed', String(isTr));
+      document.getElementById('btn-en').setAttribute('aria-pressed', String(!isTr));
+      document.getElementById('meta-doc').textContent = isTr ? 'Gizlilik Politikası' : 'Privacy Policy';
+      document.getElementById('meta-date').textContent = isTr
+        ? 'Son güncelleme: 25 Aralık 2026'
+        : 'Last updated: December 25, 2026';
+    }
+  </script>
+</body>
+</html>
